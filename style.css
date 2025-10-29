@@ -1,0 +1,103 @@
+body{text-align: center;
+background-color: lightgray;}
+h1{font: size 170px;
+    text-align: center;
+font-style: italic;}
+
+nav{text-align: center;
+background-color: rgb(61, 61, 224);
+font-size: 30px;
+color: antiquewhite;
+font-family: Arial;
+padding: 40px 0;}
+
+a{
+    margin-right: 40px;
+    text-decoration: none;
+    color: aliceblue;
+}
+#About{font-size: 100px;}
+#int{font-size: 80px;}
+#Skills{font-size: 100px;
+margin-bottom: 0;}
+
+nav a:last-child { margin-right: 0;}
+#myimg{
+    width: 550px;
+    height: 550px;
+    border: 5px solid rgb(238, 188, 96);
+    box-shadow: 0 0 0 8px rgb(221, 192, 192);
+    border-radius: 50%;}
+    
+    #t1{border-collapse: collapse;
+    font-size: x-large;
+width: 30%;
+height: 400px;
+border-color: aliceblue;
+align-items: center;
+margin: 0 auto;
+margin-top: 0px;
+margin-bottom: 0px;}
+
+th{background-color: blue;
+color: wheat;}
+
+#Projects{
+    font-size: 100px;}
+
+img{width: 756px;
+height: auto;
+margin-bottom: 10px;}
+
+h3{margin-top: 5px;
+    margin-bottom: 10px;
+    font-size: x-large;
+    font-size: 87px;
+}
+#p{margin-top: 5px;
+font-size: 90px;}
+#contant{font-size: 40px;}
+#t2{
+    margin: auto;
+    border: 20px solid blue;
+    border-collapse: collapse;
+    padding: 50px;
+    background-color: aliceblue;
+    font-size: 40px;
+    width: 50%;
+    height: 400px;}
+
+    .tb{color: aliceblue;
+    background-color: rgb(242, 211, 235);
+border: 20px;
+padding: 100px;
+font-weight: bold;}
+
+#submit{margin-top: 16px;
+width: 100px;
+height: 50px;
+font-size: 20px;
+background-color: rgb(231, 195, 149);
+color: aliceblue;}
+
+#dextop{position: fixed;
+bottom: 20px;
+right: 20px;
+background-color: aqua;
+color: black;
+border: 2px solid black;
+padding: 15px 15px 15px 15px;
+border-radius: 8px;
+width: 120px;
+height: 50px;
+text-align: center;
+font-size: 38px;}
+
+input{width: 100%;
+height: 100px;}
+
+textarea{width: 100%;
+height: 200px;
+}
+
+image{border-radius: 50%;}
